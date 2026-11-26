@@ -41,6 +41,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://neuralaim.ru/news</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://neuralaim.ru/news/naim-4-2-0</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://neuralaim.ru/news/naim-v4</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
