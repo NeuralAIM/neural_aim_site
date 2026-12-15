@@ -9,6 +9,10 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg" />
     <script>
       (() => {
+        if (/^\/account\/?$/.test(location.pathname) && location.hash.startsWith('#menu-support=')) {
+          window.location.replace('/' + location.hash);
+          return;
+        }
         const redirectPath = `${window.location.pathname}${window.location.search}${window.location.hash}`;
         window.sessionStorage.setItem("naim-spa-redirect", redirectPath);
         window.sessionStorage.setItem("naim-spa-redirect-state", JSON.stringify(window.history.state));
