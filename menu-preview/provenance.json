@@ -2,17 +2,17 @@
   "format": 2,
   "description": "Static cosmetic NAIM menu; no native bridge, account, API requests, durable storage or file actions. Hover media uses only the existing /files/NAIM.mp4. The separate reseller preview may load validated public reseller-logo SVG paths without credentials or a bounded, revalidated SVG image draft in memory.",
   "sources": {
-    "ui/index.html": "1cf730c58d5e816e9666b65cf6e3bbfab78a61e7fc493e0bd2b9edfe5dae2750",
-    "ui/style.css": "de01f612dc4ed57b29927022b89e1303ce7dc8bd5869d165d6361c11e282bca3",
-    "ui/renderer.js": "15698119484336c7fc5e5e9740092757ef9da7a220a212930092e0f2acbbeea6",
+    "ui/index.html": "a3da673f649173ce4a305da0908db10ef23f16668c4db4907fd239b1af23884a",
+    "ui/style.css": "e0527792893bf631ab5b907c5b8be13ad104febfec29b09474af37cf3acc5131",
+    "ui/renderer.js": "3a28a8101a1297125d093e4f8b191bc4603e92abc285b4f3a8d810104a384aee",
     "ui/assets/tutorial-target.webp": "a13d7d32d9cc231aca5a0b8bc06590599aa761366ac369cfd4dc50fccf28d722",
     "loader/Ubuntu-Regular.ttf": "540f19be11a368130641d00ec1c354b535c0803560f598d7d062486c9278387a",
     "loader/Ubuntu-Medium.ttf": "0d685f51c3bc394f02c8c218565ba423972cfb35c2542871e0a4ac0c3a0c16a6",
     "loader/Ubuntu-Bold.ttf": "6dbcce3fdd846f3aebc7e1890b5ccca234806cbd84763785f7ced043a99e8268",
     "ui/appearance_palette.js": "f53a198fdb1c4a1b4d046e82c83e4d31c336d29541b70bc34966b816286d9335",
-    "ui/translations/i18n.js": "b9981ff2308bcbe51f8d28f991b593835310afe70a0ed09f7cf4527d3cb1fc66",
-    "ui/translations/i18n_catalog.js": "63e5ac9301f2fde84ce9fcfd309cbf103c7dbe7c606c22a1da0311f3d0ea4bc2",
-    "ui/translations/i18n_manual.js": "acb2f18cc2d989fcc841b7b96b9d002cf4476eada245c828895869d5e411de1f",
+    "ui/translations/i18n.js": "16c2580eb2ce157b18f209399e9f80fd57bfd2be6a1d0c2a64d0e7de5d77cb39",
+    "ui/translations/i18n_catalog.js": "78419e6ac63ca353dd816d1e4a4cf35a54a969c4619d6ad24ff770a94f8661e1",
+    "ui/translations/i18n_manual.js": "e5050b5a020e35c3772aadbecc2a7276a04a8df2b608d5fe2ab98523cca6aa66",
     "ui/LUCIDE_LICENSE.txt": "69ba28760c9e2f322f765f114750d5b38a82057f74054c775387d7be91be3e17"
   },
   "site_sources": {
@@ -35,18 +35,18 @@
     "esbuild": "0.25.12"
   },
   "generated": {
-    "index.html": "0aeb92896b6a7ffa71dac4f599e933fefb14464a5425a7698d2dc033f2d3ab11",
-    "style.css": "3024f27d659fe748622daa1904026f6b5c15a8e499ce4f31c8f634f986dc4547",
+    "index.html": "67f9c220608b8b796f166f5fdab0a5d7730dbcf4fd31fd43fc6747b8af4e4bfb",
+    "style.css": "1a38350dd101098946b167769902b411783aa8c21f70cc383e7f37c15b93d8d1",
     "embed.css": "4c0279c38870b0470b63f1b9c8ab6d33a91dd99f122712ea5adc4a2c86ca1537",
-    "renderer.js": "7a05e7ce4250251edb32d5ed14b72d0209cd015fea1dc0f66525f9cf475e88b0",
+    "renderer.js": "d5e236b1ee40c85fa6c732588b32dc2d641c6ebb87d9fe50a14311f54380bf04",
     "pre.js": "cd9f0555d54a9308b3651caf29f2366b080b56cce51c6968fb0b19a367a84f6b",
     "post.js": "ffff30fe9990bb84555a07e005bd50e30b6423b3d25ce1c1ffb8ca96f523a06a",
     "theme-codec.js": "9c5db839f824dcf59ed18373686536ef2a0245497ff9996de6c36f64eeea970a",
-    "i18n.js": "ba720f19e836e1de7f631f1e6921902d652e05e7de9fa6a95829c23c103fa006",
-    "i18n_ru.js": "39be2a5f3484c8c82fa883e6986f112086106a89a7a0e4c7cd57afdc8ad850a2",
-    "i18n_zh.js": "9e04a2724084c2794b3fa67ee48bad8ea7d6a1281d602dab07ea310918b4470f",
+    "i18n.js": "c278c00197e375029877bc6d5c286d2b81816b2594baffb0725186903ea13987",
+    "i18n_ru.js": "1c543acedebf010e2f611785169b57fd1d9967cef4af48a073d4edbd58272844",
+    "i18n_zh.js": "bef7297011245c5cbc6163472f7d7968dbaf20b88e8d6afb0c6a836d2615d116",
     "LUCIDE_LICENSE.txt": "69ba28760c9e2f322f765f114750d5b38a82057f74054c775387d7be91be3e17",
-    "src/generated/menu-preview-revision.ts": "443b85328443b899a9065b0db1787d9fcdaf0a7785bd52915e9bc6e610542677"
+    "src/generated/menu-preview-revision.ts": "23e2d6510296af8cf9021699b851ae1c1538f4aeaa6f1e9c344e148d1b434d86"
   },
-  "revision": "32a5af232a5f3eb08cf7392481efd9bd21d979c05635e614501f3acee612821c"
+  "revision": "1d3fcbfd6668f895373f76bda1ae1191cb5e8fc2b18eae918c7c0a21bda3471a"
 }
