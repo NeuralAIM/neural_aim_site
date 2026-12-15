@@ -3,8 +3,8 @@
   "description": "Static cosmetic NAIM menu; no native bridge, account, API requests, durable storage or file actions. Hover media uses only the existing /files/NAIM.mp4. The separate reseller preview may load validated public reseller-logo SVG paths without credentials or a bounded, revalidated SVG image draft in memory.",
   "sources": {
     "ui/index.html": "a3da673f649173ce4a305da0908db10ef23f16668c4db4907fd239b1af23884a",
-    "ui/style.css": "e0527792893bf631ab5b907c5b8be13ad104febfec29b09474af37cf3acc5131",
-    "ui/renderer.js": "3a28a8101a1297125d093e4f8b191bc4603e92abc285b4f3a8d810104a384aee",
+    "ui/style.css": "ccdc8af9486f21edf1416bafe23b783c878f40789d2c6ebffa124ba420bcb826",
+    "ui/renderer.js": "85fb2638647e0e7dd09817794debb28cbb2bdc2988afcdac956730dfb27ec3e6",
     "ui/assets/tutorial-target.webp": "a13d7d32d9cc231aca5a0b8bc06590599aa761366ac369cfd4dc50fccf28d722",
     "loader/Ubuntu-Regular.ttf": "540f19be11a368130641d00ec1c354b535c0803560f598d7d062486c9278387a",
     "loader/Ubuntu-Medium.ttf": "0d685f51c3bc394f02c8c218565ba423972cfb35c2542871e0a4ac0c3a0c16a6",
@@ -35,10 +35,10 @@
     "esbuild": "0.25.12"
   },
   "generated": {
-    "index.html": "67f9c220608b8b796f166f5fdab0a5d7730dbcf4fd31fd43fc6747b8af4e4bfb",
-    "style.css": "1a38350dd101098946b167769902b411783aa8c21f70cc383e7f37c15b93d8d1",
+    "index.html": "fabc5a054f93dc88acd6855cb446993609cad82c13a9694eb0abd2f99c3f3f6d",
+    "style.css": "529fd8fb618be0d84f6984ff6701de8d2dd12d00f8de7c51d9f2f46321d3b51d",
     "embed.css": "4c0279c38870b0470b63f1b9c8ab6d33a91dd99f122712ea5adc4a2c86ca1537",
-    "renderer.js": "d5e236b1ee40c85fa6c732588b32dc2d641c6ebb87d9fe50a14311f54380bf04",
+    "renderer.js": "ca5d1538d9e0e78a7c7716890ae09dd027238724b127b49ba6c4ee6d609f627b",
     "pre.js": "cd9f0555d54a9308b3651caf29f2366b080b56cce51c6968fb0b19a367a84f6b",
     "post.js": "ffff30fe9990bb84555a07e005bd50e30b6423b3d25ce1c1ffb8ca96f523a06a",
     "theme-codec.js": "9c5db839f824dcf59ed18373686536ef2a0245497ff9996de6c36f64eeea970a",
@@ -46,7 +46,7 @@
     "i18n_ru.js": "1c543acedebf010e2f611785169b57fd1d9967cef4af48a073d4edbd58272844",
     "i18n_zh.js": "bef7297011245c5cbc6163472f7d7968dbaf20b88e8d6afb0c6a836d2615d116",
     "LUCIDE_LICENSE.txt": "69ba28760c9e2f322f765f114750d5b38a82057f74054c775387d7be91be3e17",
-    "src/generated/menu-preview-revision.ts": "23e2d6510296af8cf9021699b851ae1c1538f4aeaa6f1e9c344e148d1b434d86"
+    "src/generated/menu-preview-revision.ts": "abf435376d0ec7fb07d23ef731a55a77ea6b309878c9d781a50ab1276227900a"
   },
-  "revision": "1d3fcbfd6668f895373f76bda1ae1191cb5e8fc2b18eae918c7c0a21bda3471a"
+  "revision": "95d94d282684d4368b117125c4f0d4beed232f543b22c3ea5765f1c7d5ba177b"
 }
