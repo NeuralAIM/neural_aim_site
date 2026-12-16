@@ -7,13 +7,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Control Panel</title>
   
-<link rel="stylesheet" href="../menu-preview/style.css?v=529fd8fb618be0d8">
+<link rel="stylesheet" href="../menu-preview/style.css?v=9c86aa1bdaa18ee0">
 <link rel="stylesheet" href="./session.css?v=9dd5e0a35ce76720">
 <script defer src="./bridge.js?v=f48e442981fdd632"></script>
-<script defer src="../menu-preview/i18n_ru.js?v=1c543acedebf010e"></script>
-<script defer src="../menu-preview/i18n_zh.js?v=bef7297011245c5c"></script>
+<script defer src="../menu-preview/i18n_ru.js?v=b5e01675ef5a6bd6"></script>
+<script defer src="../menu-preview/i18n_zh.js?v=75ecb5d6d6a928a9"></script>
 <script defer src="../menu-preview/i18n.js?v=c278c00197e37502"></script>
-<script defer src="./runtime.js?v=4e210fbae3af9185"></script>
+<script defer src="./runtime.js?v=ff9b77ce4360aee5"></script>
 <script defer src="./session.js?v=b7ef0441d4a7d9f3"></script>
 </head>
 <body>
@@ -432,18 +432,21 @@
             </div>
           </section>
 
-          <section class="card card-wide feature-card medius-ai-natural-motion-card" id="medius-ai-natural-motion-card" data-feature-toggle="medius-ai-natural-motion-enabled" hidden>
-            <div class="feature-card-head">
-              <div class="feature-card-title"><strong data-i18n-literal>Medius Natural Motion</strong><small data-function-help-ready="1">Recommended for consoles only</small></div>
-              <div class="feature-switch"><span data-feature-state>Disabled</span><label class="toggle"><input id="medius-ai-natural-motion-enabled" type="checkbox"><span class="toggle-track"><span class="toggle-thumb"></span></span></label></div>
-            </div>
-            <div class="feature-card-body">
-              <div class="medius-natural-motion-profile-row">
-                <span><strong>Mouse movement profile</strong><small>Preserves Aim sensitivity · no {{app_name}} calibration required</small></span>
-                <strong id="medius-ai-natural-motion-status">Waiting for movement</strong>
+          <section class="card card-wide medius-ai-natural-motion-card" id="medius-ai-natural-motion-card" data-layout-card="medius-abcurves" hidden>
+            <div class="card-head"><div><strong data-i18n-literal>ABCurves</strong></div></div>
+            <div class="master-row feature-option-row">
+              <span><strong data-i18n-literal>Renderer</strong></span>
+              <div class="feature-switch">
+                <output class="feature-runtime-status" id="medius-ai-natural-motion-status" hidden></output>
+                <label class="toggle"><input id="medius-ai-natural-motion-enabled" type="checkbox" aria-label="Renderer" aria-describedby="medius-ai-natural-motion-status" data-i18n-literal><span class="toggle-track"><span class="toggle-thumb"></span></span></label>
               </div>
-              <div class="medius-natural-motion-progress" id="medius-ai-natural-motion-progress" role="progressbar" aria-label="Medius device profile status" aria-valuemin="0" aria-valuemax="100"><i></i></div>
-              <small class="medius-natural-motion-compatibility">Works with standard Aim and Classic curve. AI Natural Motion and Smart mode are selected instead, not stacked.</small>
+            </div>
+            <div class="master-row feature-option-row">
+              <span><strong data-i18n-literal>Planner</strong></span>
+              <div class="feature-switch">
+                <output class="feature-runtime-status" id="medius-planner-status" hidden></output>
+                <label class="toggle"><input id="medius-planner-enabled" type="checkbox" aria-label="Planner" aria-describedby="medius-planner-status" data-i18n-literal><span class="toggle-track"><span class="toggle-thumb"></span></span></label>
+              </div>
             </div>
           </section>
 
@@ -1147,6 +1150,7 @@
                 <select id="market-category" aria-label="Category">
                   <option value="all">All categories</option>
                   <option value="config">Configs</option>
+                  <option value="rcs">RCS sets</option>
                   <option value="script">Scripts</option>
                   <option value="model">Models</option>
                   <option value="other">Other</option>
@@ -2519,7 +2523,7 @@
     <button class="hotkey-root-action" id="hotkey-range-customize" type="button" role="menuitem" aria-haspopup="dialog" aria-expanded="false" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="sliders-horizontal"><path d="M10 5H3"></path><path d="M12 19H3"></path><path d="M14 3v4"></path><path d="M16 17v4"></path><path d="M21 12h-9"></path><path d="M21 19h-5"></path><path d="M21 5h-7"></path><path d="M8 10v4"></path><path d="M8 12H3"></path></svg><span>Slider range</span></button>
     <button class="hotkey-root-action" id="hotkey-select-customize" type="button" role="menuitem" aria-haspopup="dialog" aria-expanded="false" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="list-filter"><path d="M3 6h18"></path><path d="M7 12h10"></path><path d="M10 18h4"></path></svg><span>Visible items</span></button>
     <button class="hotkey-root-action hotkey-root-fire-key" id="fire-key-capture" type="button" role="menuitem" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="mouse"><rect x="5" y="2" width="14" height="20" rx="7"></rect><path d="M12 6v4"></path></svg><span>Fire button</span><b id="fire-key-name">LMB</b></button>
-    <div class="hotkey-axis-mode" id="hotkey-axis-mode" hidden><span><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="sliders-horizontal"><path d="M10 5H3"></path><path d="M12 19H3"></path><path d="M14 3v4"></path><path d="M16 17v4"></path><path d="M21 12h-9"></path><path d="M21 19h-5"></path><path d="M21 5h-7"></path><path d="M8 10v4"></path><path d="M8 12H3"></path></svg><span><strong>Separate axes</strong><small>Individual X and Y sensitivity</small></span></span><label class="toggle"><input id="hotkey-axis-mode-toggle" type="checkbox"><span class="toggle-track"><span class="toggle-thumb"></span></span></label></div>
+    <button class="hotkey-root-action" id="hotkey-axis-mode" type="button" role="menuitem" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="mouse"><rect x="5" y="2" width="14" height="20" rx="7"></rect><path d="M12 6v4"></path></svg><span>Separate axes</span></button>
     <button class="hotkey-root-action hotkey-root-calibration" id="hotkey-fov-calibration" type="button" role="menuitem" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></svg><span id="hotkey-fov-calibration-label">Calibrate</span></button>
     <button class="hotkey-root-action" id="hotkey-weapons-apply" type="button" role="menuitem" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="copy"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span>Apply to all weapons</span></button>
     <button class="hotkey-root-action" id="hotkey-weapons-apply-card" type="button" role="menuitem" hidden><svg class="lucide-icon" viewBox="0 0 24 24" aria-hidden="true" data-lucide="layers"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg><span>Apply card to all weapons</span></button>

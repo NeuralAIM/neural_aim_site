@@ -2,21 +2,21 @@
   "format": 2,
   "description": "Static cosmetic NAIM menu; no native bridge, account, API requests, durable storage or file actions. Hover media uses only the existing /files/NAIM.mp4. The separate reseller preview may load validated public reseller-logo SVG paths without credentials or a bounded, revalidated SVG image draft in memory.",
   "sources": {
-    "ui/index.html": "a3da673f649173ce4a305da0908db10ef23f16668c4db4907fd239b1af23884a",
-    "ui/style.css": "ccdc8af9486f21edf1416bafe23b783c878f40789d2c6ebffa124ba420bcb826",
-    "ui/renderer.js": "85fb2638647e0e7dd09817794debb28cbb2bdc2988afcdac956730dfb27ec3e6",
+    "ui/index.html": "f72bebf5243fe10829c1d5c256356eac2f26678ef4e867628efeceadcf1ad36d",
+    "ui/style.css": "4971ba01a771276bd9765beecd1806e2c7a298c5f3f79590ade5246bad50b0fa",
+    "ui/renderer.js": "b1199a939e97215ad6c176781814ad635f5f710725f6ce892b94052e1ef781b3",
     "ui/assets/tutorial-target.webp": "a13d7d32d9cc231aca5a0b8bc06590599aa761366ac369cfd4dc50fccf28d722",
     "loader/Ubuntu-Regular.ttf": "540f19be11a368130641d00ec1c354b535c0803560f598d7d062486c9278387a",
     "loader/Ubuntu-Medium.ttf": "0d685f51c3bc394f02c8c218565ba423972cfb35c2542871e0a4ac0c3a0c16a6",
     "loader/Ubuntu-Bold.ttf": "6dbcce3fdd846f3aebc7e1890b5ccca234806cbd84763785f7ced043a99e8268",
     "ui/appearance_palette.js": "f53a198fdb1c4a1b4d046e82c83e4d31c336d29541b70bc34966b816286d9335",
     "ui/translations/i18n.js": "16c2580eb2ce157b18f209399e9f80fd57bfd2be6a1d0c2a64d0e7de5d77cb39",
-    "ui/translations/i18n_catalog.js": "78419e6ac63ca353dd816d1e4a4cf35a54a969c4619d6ad24ff770a94f8661e1",
-    "ui/translations/i18n_manual.js": "e5050b5a020e35c3772aadbecc2a7276a04a8df2b608d5fe2ab98523cca6aa66",
+    "ui/translations/i18n_catalog.js": "bd2cb1b14ef4e9c44174587b1a769c0b19118722993584dcc437674bc6630dd9",
+    "ui/translations/i18n_manual.js": "719115a17389594c3e4b89fd83d0ecac1b16e44edf549cbc6404314ad8d047bd",
     "ui/LUCIDE_LICENSE.txt": "69ba28760c9e2f322f765f114750d5b38a82057f74054c775387d7be91be3e17"
   },
   "site_sources": {
-    "tools/menu-playground/embed.css": "2b8317035425dac905ea23b6cf3799cb3dd11feae35b400d2d29c9f45fb2ede3",
+    "tools/menu-playground/embed.css": "b6d091ecc48fc33108ab4b5237f79f1183c2310827b99ae4827a435623314591",
     "tools/menu-playground/trainer-demo.js": "a1b1e4dd90bcdc4f55e3ef73344df545a10f3f2507ef2927379ed27ee289dd68",
     "tools/menu-playground/pre.js": "cc4f5a6859fec808959fbe10b198837bcb46f2221b22b34492f777a0bab8077b",
     "tools/menu-playground/post.js": "b8bf23a06e798d3dddf8ca543dd1e8d90a94b94683b5606342466babda1d2b2a",
@@ -24,7 +24,7 @@
     "src/lib/reseller-menu-preview.ts": "8e852d201cb0a974e56ac350b43974015299bad6f9de1af54beaf8bacd0c67e0",
     "src/lib/reseller-palette.ts": "14de7a5f3dcc1761d5c9bec7288df29cf81cdef843eb951cb267858a3574a05c",
     "src/lib/reseller-logo-draft.ts": "e30d5793278e7989128eff3217e8b5fd58463b9929479c196e95e8e3fc8fb426",
-    "tools/sync-menu-playground.mjs": "b60f734392366ace375aa4e2037e8bc25f5a65aa77dfb5a1a47091b11081c999",
+    "tools/sync-menu-playground.mjs": "d56346babb1c6abf164e591abc59d34c8512257ddf2feec6ce496b02abbb2e50",
     "tools/fonts/woff2.json": "460e149d4891a5af25c2e6217a3445e52a4234edf61c8b41e8e625a8b31e5a7b",
     "public/fonts/Ubuntu-Regular.woff2": "89a1218d283b42c3f6facb6ab04eb0beb11ab1064f55e9b80fee895100c8e21b",
     "public/fonts/Ubuntu-Medium.woff2": "5eaee3ad6bf1919ed33d5fa334ba337fdaa140f351c2aa98dc74f97dad657e34",
@@ -35,18 +35,18 @@
     "esbuild": "0.25.12"
   },
   "generated": {
-    "index.html": "fabc5a054f93dc88acd6855cb446993609cad82c13a9694eb0abd2f99c3f3f6d",
-    "style.css": "529fd8fb618be0d84f6984ff6701de8d2dd12d00f8de7c51d9f2f46321d3b51d",
-    "embed.css": "4c0279c38870b0470b63f1b9c8ab6d33a91dd99f122712ea5adc4a2c86ca1537",
-    "renderer.js": "ca5d1538d9e0e78a7c7716890ae09dd027238724b127b49ba6c4ee6d609f627b",
+    "index.html": "8da0b960cc54ed3d2de1a3bdb62ca0f1670a9081913d54560bc0b770e2aed3a5",
+    "style.css": "9c86aa1bdaa18ee005aafbf3ffe363d05e3eb3adce9f8726779ec2e3062d932f",
+    "embed.css": "50f26e91fea01de58b7abe3e9f40743657adf2b77b795e94d7c8557de4cc9b6e",
+    "renderer.js": "ebdb7494f768707c5bbcd9c7460f40afb7d5cf5f8318585f2b668ece40a910a2",
     "pre.js": "cd9f0555d54a9308b3651caf29f2366b080b56cce51c6968fb0b19a367a84f6b",
     "post.js": "ffff30fe9990bb84555a07e005bd50e30b6423b3d25ce1c1ffb8ca96f523a06a",
     "theme-codec.js": "9c5db839f824dcf59ed18373686536ef2a0245497ff9996de6c36f64eeea970a",
     "i18n.js": "c278c00197e375029877bc6d5c286d2b81816b2594baffb0725186903ea13987",
-    "i18n_ru.js": "1c543acedebf010e2f611785169b57fd1d9967cef4af48a073d4edbd58272844",
-    "i18n_zh.js": "bef7297011245c5cbc6163472f7d7968dbaf20b88e8d6afb0c6a836d2615d116",
+    "i18n_ru.js": "b5e01675ef5a6bd63c43966886f27939f26140472547ff95f7a0ff2b972ef416",
+    "i18n_zh.js": "75ecb5d6d6a928a95a0ec68c3673e36bb11f5ecd38b61c4b5cf23a2e54e962d9",
     "LUCIDE_LICENSE.txt": "69ba28760c9e2f322f765f114750d5b38a82057f74054c775387d7be91be3e17",
-    "src/generated/menu-preview-revision.ts": "abf435376d0ec7fb07d23ef731a55a77ea6b309878c9d781a50ab1276227900a"
+    "src/generated/menu-preview-revision.ts": "b7aeb44409efee42842bf26d5f3b32713f2cddb0fa62eca0081b3438a65a95f0"
   },
-  "revision": "95d94d282684d4368b117125c4f0d4beed232f543b22c3ea5765f1c7d5ba177b"
+  "revision": "c0087d873fb431fbd86050e4a4f6ce0c6dced8b52e56b98d0402e0721f22ba1a"
 }
